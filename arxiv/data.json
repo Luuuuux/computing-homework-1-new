@@ -1,66 +1,69 @@
 [
   {
-    "title": "Learning to Learn Experiential Knowledge",
+    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
     "authors": [
-      "Tong Chen",
-      "Teng Xiao",
-      "Mohan Cao",
-      "Chuanyang Jin",
-      "Faeze Brahman",
-      "Akari Asai",
-      "Hannaneh Hajishirzi",
-      "Luke Zettlemoyer"
+      "Dingxi Zhang",
+      "Alexey Gavryushin",
+      "Bernt Schiele",
+      "Marc Pollefeys",
+      "Haofei Xu"
     ],
-    "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
-    "pdf_url": "https://arxiv.org/pdf/2612.06319v1",
-    "published": "2026-12-03T18:59:55Z",
-    "fetched_at": "2026-12-06T06:38:43.494267"
+    "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
+    "pdf_url": "https://arxiv.org/pdf/2612.07985v1",
+    "published": "2026-12-04T18:59:58Z",
+    "fetched_at": "2026-12-07T07:08:48.790383"
   },
   {
-    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
     "authors": [
-      "Ruchit Rawal",
-      "Menglin Jia",
-      "Kaiyu Yue",
-      "Tom Goldstein"
+      "George Stoica",
+      "Yashas Samaga",
+      "Ali Farhadi",
+      "Ranjay Krishna",
+      "Judy Hoffman"
     ],
-    "abstract": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting point, resulting in single-pass images that match the quality of a more expensive multi-step pipeline. Trained from scratch, our model achieves 0.82 on GenEval in a single forward pass without guidance. Operating on dense visual latents, the model also performs zero-shot edits on images by deleting, moving, rescaling a subject's tokens, remapping tokens to follow a painted layout, or shifting their latents along attribute directions--each in one forward pass without inversion. Interpolating captions or latents on the sphere produces coherent intermediate images. With brief fine-tuning, the same model handles one-step inpainting, outpainting, spatial control, and instruction-based editing in a single forward pass.",
-    "pdf_url": "https://arxiv.org/pdf/2612.06311v1",
-    "published": "2026-12-03T18:59:22Z",
-    "fetched_at": "2026-12-06T06:38:43.494287"
+    "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
+    "pdf_url": "https://arxiv.org/pdf/2612.07984v1",
+    "published": "2026-12-04T18:59:56Z",
+    "fetched_at": "2026-12-07T07:08:48.790404"
   },
   {
-    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
     "authors": [
-      "Ziyao Shangguan",
-      "Ann Song",
-      "Tesca Fitzgerald"
+      "Jaden Park",
+      "Yiqun Mei",
+      "Yong Jae Lee",
+      "Shraman Pramanick"
     ],
-    "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.",
-    "pdf_url": "https://arxiv.org/pdf/2612.06308v1",
-    "published": "2026-12-03T18:59:09Z",
-    "fetched_at": "2026-12-06T06:38:43.494298"
+    "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+    "pdf_url": "https://arxiv.org/pdf/2612.07980v1",
+    "published": "2026-12-04T18:59:39Z",
+    "fetched_at": "2026-12-07T07:08:48.790416"
   },
   {
-    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
     "authors": [
-      "Ryo Sakai",
-      "Kohei Suzuki"
+      "Roopshree Banchode",
+      "Swayam Mohta",
+      "Raghunathan Ramakrishnan",
+      "Shampa Raghunathan"
     ],
-    "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent, it restores the echo-state property for chains of up to 64 qubits. At a fixed number of features, the memory capacity of the TNRC grows with the width of the chain, its number of qubits, as that of a delay line grows with its length. At 64 qubits, it exceeds that of an echo state network with as many nodes as the TNRC has features. Meanwhile, the state remains nearly pure, and the entanglement across each bond, which cannot exceed $\\logχ$, stays far below this bound. Together, these results indicate that the memory is provided by the width of the chain and requires little entanglement. The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.",
-    "pdf_url": "https://arxiv.org/pdf/2612.06309v1",
-    "published": "2026-12-03T18:59:09Z",
-    "fetched_at": "2026-12-06T06:38:43.494307"
+    "abstract": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
+    "pdf_url": "https://arxiv.org/pdf/2612.07979v1",
+    "published": "2026-12-04T18:59:38Z",
+    "fetched_at": "2026-12-07T07:08:48.790427"
   },
   {
-    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
     "authors": [
-      "Zuhao Liu",
-      "Tolga Birdal"
+      "Myron Theocharakis",
+      "Hannah Lange",
+      "Tizian Blatz",
+      "Annabelle Bohrdt"
     ],
-    "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemannian score, yielding a score direction supervision alongside distance regression. Our novel stochastic tempered geodesic projection unifies denoising and sampling. To zero-shot generalize to unseen hands, we train only a lightweight adapter using kinematic correspondences, requiring no target-hand interaction data. Over six training embodiments and one unseen hand, we demonstrate improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control.",
-    "pdf_url": "https://arxiv.org/pdf/2612.06306v1",
-    "published": "2026-12-03T18:59:04Z",
-    "fetched_at": "2026-12-06T06:38:43.494318"
+    "abstract": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
+    "pdf_url": "https://arxiv.org/pdf/2612.07965v1",
+    "published": "2026-12-04T18:55:48Z",
+    "fetched_at": "2026-12-07T07:08:48.790437"
   }
 ]
