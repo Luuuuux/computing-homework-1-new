@@ -1,90 +1,78 @@
 [
   {
-    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
     "authors": [
-      "Md Haider Zama",
-      "David Romero",
-      "Salman Khan",
-      "Ivan Laptev",
-      "Fabio Pizzati"
+      "Sara Pieri",
+      "Paul Pacaud",
+      "Josef Sivic",
+      "Shizhe Chen",
+      "Cordelia Schmid"
     ],
-    "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
-    "pdf_url": "https://arxiv.org/pdf/2612.17344v1",
-    "published": "2026-12-10T18:59:55Z",
-    "fetched_at": "2026-12-13T12:29:56.547247"
+    "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+    "pdf_url": "https://arxiv.org/pdf/2612.19034v1",
+    "published": "2026-12-11T18:59:41Z",
+    "fetched_at": "2026-12-14T13:13:07.869947"
   },
   {
-    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
     "authors": [
-      "Guangzhao He",
-      "Linyi Jin",
-      "Pratul P. Srinivasan",
-      "Hadar Averbuch-Elor",
-      "Wei-Chiu Ma",
-      "George Kopanas",
-      "Noah Snavely",
-      "Aleksander Holynski",
-      "Jonathan T. Barron",
-      "Philipp Henzler",
-      "Dor Verbin"
+      "Juncheng Mu",
+      "Chengyu Bai",
+      "Longfei Li",
+      "Chenxiao Zhang",
+      "Youliang Zhang",
+      "Shaoting Qiao",
+      "Heyuan Yao",
+      "Hao Luo",
+      "Zhilong Zhang",
+      "Guanghao Li",
+      "Shanghang Zhang",
+      "Boyi Li",
+      "Huazhe Xu",
+      "Qian Wang"
     ],
-    "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
-    "pdf_url": "https://arxiv.org/pdf/2612.17342v1",
-    "published": "2026-12-10T18:59:54Z",
-    "fetched_at": "2026-12-13T12:29:56.547277"
+    "abstract": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+    "pdf_url": "https://arxiv.org/pdf/2612.19032v1",
+    "published": "2026-12-11T18:59:17Z",
+    "fetched_at": "2026-12-14T13:13:07.869977"
   },
   {
-    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
     "authors": [
-      "Alejandro J. Garza",
-      "Duccio Malinverni",
-      "Nidhin Thomas",
-      "Franco Pellegrini",
-      "Debojyoti Das",
-      "Ishan Nadkarni",
-      "Mario Geiger",
-      "Mohammad Ghazi-Vakili",
-      "Roman Zubatyuk",
-      "Darcie Miller",
-      "M. Madan Babu",
-      "Emine Kucukbenli",
-      "Christoph Gorgulla"
+      "Yining Yuan",
+      "Weiru Liu",
+      "Nirav Ajmeri"
     ],
-    "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interactions that ab initio methods find where the antiviral drug lenacapavir binds the capsid of human immunodeficiency virus, which superposed atomic densities do not. In X-ray crystallography, RhoVER densities reproduce the improvements of explicit quantum calculations over conventional spherical-atom models, while in electron diffraction they reveal a hydrogen bond absent from a previously deposited structure. These results establish electron-density learning as a physics-based framework for predicting diverse observables without property-specific training, making electronic structure accessible at biological scales.",
-    "pdf_url": "https://arxiv.org/pdf/2612.17340v1",
-    "published": "2026-12-10T18:59:51Z",
-    "fetched_at": "2026-12-13T12:29:56.547301"
+    "abstract": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn. The critic internalised the norm under individual, peer and hybrid sanctions.",
+    "pdf_url": "https://arxiv.org/pdf/2612.19031v1",
+    "published": "2026-12-11T18:59:07Z",
+    "fetched_at": "2026-12-14T13:13:07.869989"
   },
   {
-    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
     "authors": [
-      "Nataliya Kosmyna",
-      "Eugene Hauptmann",
-      "Diane Balallo",
-      "Pattie Maes"
+      "Syamantak Kumar",
+      "Brian Jiang",
+      "Noah Golowich",
+      "Purnamrita Sarkar"
     ],
-    "abstract": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process information splintered starting with the first songs, cave paintings and all the way to the written books, calculators, websites, mobile phones, Large Language Models (LLMs), Brain-Computer Interfaces (BCIs). This work addresses the spectrum of cognitive abilities impacted by use of multitude of our current and future technologies, providing the summary for future cognitive anthropologists to dig deeper. We offer a multidimensional framework to map the impact on human cognition in temporal, attentional, augmentation, diminishment, and other dimensions. Our framework builds upon analysis of over 160 papers and provides an overview of each tool in the proposed framework and its cognitive impact on each age group. Finally, we introduce KChart interactive tool to be able to track the impact on the human cognition and differentiate between multiple tools.",
-    "pdf_url": "https://arxiv.org/pdf/2612.17326v1",
-    "published": "2026-12-10T18:58:48Z",
-    "fetched_at": "2026-12-13T12:29:56.547316"
+    "abstract": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error after editing and diffusion inversion.\n  Motivated by the observation that different edits affect different latent directions, we analyze how editing perturbations propagate through diffusion inversion. Under a Gaussian data model, we show that inversion can attenuate perturbations along directions with large data variance. Drawing on high-dimensional covariance estimation, we learn stable subspaces from latent recovery errors by exploiting covariance structure in the Fourier basis. Building on Gunn, Zhao, and Song (ICLR, 2025), we embed pseudorandom codewords in the learned orthonormal subspace. Under an anisotropic Gaussian recovery-error model, we establish a regime in which restricting the code to low-variance coordinates yields asymptotically perfect detection, whereas the full-dimensional detector has no asymptotic power beyond its false-positive rate. Our construction preserves the marginal generation distribution and inherits computational undetectability under the PRC security assumptions.\n  EigenMark demonstrates substantial improvements in robustness over existing watermarking algorithms without compromising image quality. Across 16 edits, mean detection improves over the full-dimensional PRC watermark of Gunn et al. from 66.6% to 95.0% on MS-COCO and from 67.3% to 96.3% on Stable Diffusion Prompts.",
+    "pdf_url": "https://arxiv.org/pdf/2612.19030v1",
+    "published": "2026-12-11T18:59:06Z",
+    "fetched_at": "2026-12-14T13:13:07.870001"
   },
   {
-    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
     "authors": [
-      "Jieneng Chen",
-      "Ruihong Shen",
-      "Chengxin Qian",
-      "Evans Han",
-      "Haowen Zhou",
-      "Sean Wu",
-      "Joshua B. Tenenbaum",
-      "Zhanpeng He",
-      "James Zou",
-      "Jiajun Wu"
+      "Daniel Sanchez",
+      "Tolga Birdal",
+      "Stefanos Zafeiriou",
+      "Simone Foti",
+      "Massimiliano Esposito"
     ],
-    "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
-    "pdf_url": "https://arxiv.org/pdf/2612.17324v1",
-    "published": "2026-12-10T18:58:45Z",
-    "fetched_at": "2026-12-13T12:29:56.547336"
+    "abstract": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
+    "pdf_url": "https://arxiv.org/pdf/2612.19029v1",
+    "published": "2026-12-11T18:59:04Z",
+    "fetched_at": "2026-12-14T13:13:07.870013"
   }
 ]
