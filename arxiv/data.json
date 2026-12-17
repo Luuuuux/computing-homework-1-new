@@ -1,67 +1,77 @@
 [
   {
-    "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+    "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
     "authors": [
-      "Mehar Khurana",
-      "Nikhil Keetha",
-      "Khiem Vuong",
-      "Marcel Schreiber",
-      "Tarasha Khurana",
-      "Deva Ramanan"
+      "Maximilian Leutschafft",
+      "Angela Dai"
     ],
-    "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or \"2.6D\" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for \"cheaply\" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.",
-    "pdf_url": "https://arxiv.org/pdf/2612.25145v1",
-    "published": "2026-12-15T18:59:02Z",
-    "fetched_at": "2026-12-16T11:25:02.889605"
+    "abstract": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing tolerances. Current benchmarks evaluate only the perfect, already-assembled model, omitting the design rules that ensure its practical feasibility. To close this gap, we introduce WatchYourSTEP, a benchmark comprising 20 open-ended design tasks, ranging from a hydraulic pump to a planetary drive, some with over 280 bodies. A deterministic validator judges each submission through 44 checks grounded in machine-design literature and standards, without needing a reference solution or an AI judge. We find that frontier agents are largely able to model mechanisms that work in principle but omit the engineering design rules that make designs work in reality: function categories pass in 63-86% of runs across four agents, design-rule categories only in 23-41%. A design-rule checklist raises design-rule pass rates from 42% to 73% for Claude Opus and from 32% to 44% for GPT-6 Astra, whereas higher reasoning effort and geometric tools barely help. We conclude that current agents can build machines that work in an idealized virtual setting but lack the engineering knowledge to produce designs that work in reality.",
+    "pdf_url": "https://arxiv.org/pdf/2612.26367v1",
+    "published": "2026-12-16T11:06:54Z",
+    "fetched_at": "2026-12-17T05:11:49.365042"
   },
   {
-    "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
     "authors": [
-      "Viet Nguyen",
-      "Chi Tran",
-      "Anh Nguyen",
-      "Vishal M. Patel"
+      "Jiří Kubalík",
+      "Erik Derner",
+      "Naďa Fučelová",
+      "Robert Babuška"
     ],
-    "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.",
-    "pdf_url": "https://arxiv.org/pdf/2612.25141v1",
-    "published": "2026-12-15T18:58:43Z",
-    "fetched_at": "2026-12-16T11:25:02.889625"
+    "abstract": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this search informed and dynamic. We investigate how much a low-cost, lightweight LLM can contribute when GP performs the search, which operations benefit most from its assistance, and at what token cost. To this end, we introduce SEER (Semantic Evolutionary Equation Regression), which delegates parent selection, variation, or survival to GPT-4.1 mini every fourth generation. We evaluate SEER on a synthetic parallel-resistor law and noisy laboratory data from a fermenter and a disc rotating under dry friction. In matched GP-run snapshots, LLM crossover/mutation gives the most consistent improvement to the validation front. In complete runs, it also enters the success region more often and earlier than GP on the friction problem, as does analysis-based generation on the resistor problem. No LLM configuration does so on the fermenter problem. Among runs that enter the region, a lower best test RMSE than GP appears only once, for analysis-based generation on the friction problem. The mechanisms also differ in cost: analysis-based generation has the lowest median input-token use per run, while LLM survival has the lowest recorded API charge.",
+    "pdf_url": "https://arxiv.org/pdf/2612.26359v1",
+    "published": "2026-12-16T10:59:22Z",
+    "fetched_at": "2026-12-17T05:11:49.365061"
   },
   {
-    "title": "Tour the World Using Internet Photos",
+    "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
     "authors": [
-      "Laith Tahboub",
-      "Vinayak Gupta",
-      "Hadi Alzayer",
-      "Jia-Bin Huang"
+      "Wenzhe Gu",
+      "Jiawei Liu",
+      "Shaokang Dong",
+      "Jingze Song",
+      "Longfei Liao",
+      "Hongwei Yuan",
+      "Shangge Liu",
+      "Yukun Chen",
+      "Minjin Xie",
+      "Ziting Li",
+      "Minghang Deng",
+      "Xiyang Du",
+      "Xianhui Lin",
+      "Qian Feng",
+      "Borui Kang",
+      "Weihong Lin",
+      "Peng Zhang"
     ],
-    "abstract": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.",
-    "pdf_url": "https://arxiv.org/pdf/2612.25140v1",
-    "published": "2026-12-15T18:58:38Z",
-    "fetched_at": "2026-12-16T11:25:02.889635"
+    "abstract": "Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine whether the source text contains a match for a given target, and how many matching spans exist and where they occur. We introduce LingDT-Decision-Extract, which extends candidate matching to token-level membership prediction. We develop competitive and non-competitive decision heads: the former assigns each token to at most one target, while the latter accommodates overlapping spans across targets. Both recover source spans in a single backbone forward pass. We investigate whether sequence-level judgment and token-level localization benefit from jointly learning a decision-layer matching function. Under non-competitive inside-outside (IO) labeling, we compare UniDecision, which unifies query and key projections across granularities, with SepDecision, which uses task-specific decision heads. With extraction-only supervised fine-tuning, SepDecision attains higher extraction Macro-F1 on three of four backbones; sequence-level supervision reverses the ranking on all three. Averaged across the four backbones, UniDecision moves from a 1.88-point deficit to a 3.27-point advantage. We further propose Structured Decision Post-Training (SDPT), which first optimizes complete extraction predictions via reward-guided learning and then refines local membership decisions using a teacher's label distributions. Relative to joint supervised fine-tuning, SDPT improves extraction Macro-F1 and Micro-F1 by averages of 3.24 and 3.01 points across eight configurations of the 4B and Tiny backbones. Although both stages train exclusively on extraction data and select models by extraction performance, mean single-choice accuracy improves in all eight configurations, with an average gain of 0.57 points.",
+    "pdf_url": "https://arxiv.org/pdf/2612.26357v1",
+    "published": "2026-12-16T10:58:40Z",
+    "fetched_at": "2026-12-17T05:11:49.365080"
   },
   {
-    "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "title": "Neural Control of Nonlinear Systems with Guaranteed Stability via Direct Parameterization and Lipschitz Bound",
     "authors": [
-      "Walter Simoncini",
-      "Dheeraj Varghese",
-      "Pedro M. P. Curvo",
-      "Gertjan J. Burghouts",
-      "Cees G. M. Snoek"
+      "Tien Dat Vu",
+      "Phuong Tung Pham",
+      "Quoc Chi Nguyen"
     ],
-    "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
-    "pdf_url": "https://arxiv.org/pdf/2612.25139v1",
-    "published": "2026-12-15T18:58:23Z",
-    "fetched_at": "2026-12-16T11:25:02.889646"
+    "abstract": "In this study, we address a challenging question in learning-based control: how to employ a neural controller for nonlinear systems while still guaranteeing stability of the system. This study introduces an entirely new training approach for feedforward neural networks, which can be applied to various training techniques in machine learning, such as reinforcement learning, imitation learning, and several classes of supervised and unsupervised learning in general. The employed architecture consists of a baseline controller that ensures the stability of the nominal system, although its control performance is not sufficiently high. A neural correction signal is added to improve the control performance. However, the neural network cannot be trained freely, but must be subject to the stability conditions of the nonlinear system, which constitute physics-based constraints. A greater challenge arises from the fact that training under constraints is not a straightforward problem in machine learning. We overcome this challenge by parameterizing the neural network weights as functions of free variables, such that regardless of how these free variables change, the entire network always satisfies the prescribed constraints. In other words, we develop a new methodology that starts from prescribed conditions and redesigns the neural network such that its evolution throughout the learning process inherently satisfies these conditions. A nonlinear example is presented to validate the performance of the neural controller.",
+    "pdf_url": "https://arxiv.org/pdf/2612.26351v1",
+    "published": "2026-12-16T10:53:42Z",
+    "fetched_at": "2026-12-17T05:11:49.365103"
   },
   {
-    "title": "Classical Verification of Quantum Computation without Structure",
+    "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
     "authors": [
-      "Atul Mantri"
+      "Wenshuai Yao",
+      "Yuannuo Feng",
+      "Yizhe Chen",
+      "Wenyong Zhou"
     ],
-    "abstract": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends a single classical string that anyone can check. To our knowledge, prior single-prover protocols with a classical verifier and no quantum setup rely on structured assumptions such as learning with errors, or primitives such as homomorphic encryption and obfuscation.\n  In the quantum random oracle model, we give publicly verifiable one-message classical protocols for BQP and SampBQP, sound against computationally unbounded quantum provers making up to 2^λqueries for security parameter λ. The verifier's check is deterministic. For SampBQP, the verifier uses fresh public coins to output a sample within any inverse-polynomial trace distance, averaged over oracle and coins, of an ideal sample independent of any external quantum reference.\n  For QMA, we give a publicly verifiable NIZK argument of quantum knowledge with classical proofs, whose honest prover uses polynomially many witness copies. Given one copy of an efficient prover's state and black-box access to its unitaries, inverses, and controlled versions, an expected polynomial-time extractor outputs a witness, up to complex conjugation, accepted by an amplified verifier with probability at least the prover's minus negligible loss. A variant gives strict polynomial-time extraction on fixed statements.\n  Our prover runs a variant of the Yamakawa-Zhandry algorithm [FOCS 2022] on encoded copies of a Feynman-Kitaev history state. The codeword's oracle bits are distributed, up to small error, as outcomes of one fixed measurement estimating both X and Z, so no state commitment is needed. We also prove that, in this model, no classical qubit commitment in the syntax of Gunn et al. [STOC 2025] is binding against computationally unbounded committers making polynomially many quantum queries.",
-    "pdf_url": "https://arxiv.org/pdf/2612.25138v1",
-    "published": "2026-12-15T18:58:09Z",
-    "fetched_at": "2026-12-16T11:25:02.889656"
+    "abstract": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops finish the current one. Predicting several tokens at once could hide more decoding latency, but an early error invalidates every subsequent prediction along the same path. We introduce LoopFlash, a self-speculative decoder that applies trained low-rank adapters only at temporary noise positions, enabling the target model's own shallow loops to predict multiple future tokens in parallel. When a suffix repeats, LoopFlash instead copies its earlier continuation from the request history. The frozen target verifies both types of draft at full depth. On Ouro-1.4B, when no history match is found, our shallow drafter correctly predicts an average of 4.56 consecutive tokens beyond the first prediction, out of seven additional tokens. Across five models and five benchmarks, LoopFlash achieves geometric mean speedups of $5.56$--$13.24\\times$ over greedy autoregression and $2.03$--$2.51\\times$ over dual-proposal LoopSpec.",
+    "pdf_url": "https://arxiv.org/pdf/2612.26350v1",
+    "published": "2026-12-16T10:53:29Z",
+    "fetched_at": "2026-12-17T05:11:49.365115"
   }
 ]
