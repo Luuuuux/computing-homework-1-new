@@ -1,77 +1,69 @@
 [
   {
-    "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
     "authors": [
-      "Maximilian Leutschafft",
-      "Angela Dai"
+      "Zigeng Chen",
+      "Zhenxiong Tan",
+      "Ruonan Yu",
+      "Xinchao Wang"
     ],
-    "abstract": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing tolerances. Current benchmarks evaluate only the perfect, already-assembled model, omitting the design rules that ensure its practical feasibility. To close this gap, we introduce WatchYourSTEP, a benchmark comprising 20 open-ended design tasks, ranging from a hydraulic pump to a planetary drive, some with over 280 bodies. A deterministic validator judges each submission through 44 checks grounded in machine-design literature and standards, without needing a reference solution or an AI judge. We find that frontier agents are largely able to model mechanisms that work in principle but omit the engineering design rules that make designs work in reality: function categories pass in 63-86% of runs across four agents, design-rule categories only in 23-41%. A design-rule checklist raises design-rule pass rates from 42% to 73% for Claude Opus and from 32% to 44% for GPT-6 Astra, whereas higher reasoning effort and geometric tools barely help. We conclude that current agents can build machines that work in an idealized virtual setting but lack the engineering knowledge to produce designs that work in reality.",
-    "pdf_url": "https://arxiv.org/pdf/2612.26367v1",
-    "published": "2026-12-16T11:06:54Z",
-    "fetched_at": "2026-12-17T05:11:49.365042"
+    "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+    "pdf_url": "https://arxiv.org/pdf/2612.29072v1",
+    "published": "2026-12-17T16:26:37Z",
+    "fetched_at": "2026-12-18T04:39:10.672380"
   },
   {
-    "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+    "title": "Stability of deep test-time-training memories: divergence and silent collapse",
     "authors": [
-      "Jiří Kubalík",
-      "Erik Derner",
-      "Naďa Fučelová",
-      "Robert Babuška"
+      "Joseph Léger",
+      "Amaury Planquart",
+      "Lai Xing Ng",
+      "Joo Hwee Lim",
+      "Christophe Jouffrais",
+      "Benoit R Cottereau",
+      "Qianli Xu"
     ],
-    "abstract": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this search informed and dynamic. We investigate how much a low-cost, lightweight LLM can contribute when GP performs the search, which operations benefit most from its assistance, and at what token cost. To this end, we introduce SEER (Semantic Evolutionary Equation Regression), which delegates parent selection, variation, or survival to GPT-4.1 mini every fourth generation. We evaluate SEER on a synthetic parallel-resistor law and noisy laboratory data from a fermenter and a disc rotating under dry friction. In matched GP-run snapshots, LLM crossover/mutation gives the most consistent improvement to the validation front. In complete runs, it also enters the success region more often and earlier than GP on the friction problem, as does analysis-based generation on the resistor problem. No LLM configuration does so on the fermenter problem. Among runs that enter the region, a lower best test RMSE than GP appears only once, for analysis-based generation on the friction problem. The mechanisms also differ in cost: analysis-based generation has the lowest median input-token use per run, while LLM survival has the lowest recorded API charge.",
-    "pdf_url": "https://arxiv.org/pdf/2612.26359v1",
-    "published": "2026-12-16T10:59:22Z",
-    "fetched_at": "2026-12-17T05:11:49.365061"
+    "abstract": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed cost, regardless of the context length. The mechanism is fragile. The memory is a network continuously rewritten by the data it must retain, and several works report instabilities. Yet no stability condition has been established for a memory that is itself a deep network. We study this stability on two independent implementations, ours and the most widely used open implementation. We find two ways in which these memories fail. The first is divergence. The error on which the memory learns, its inner loss, has a curvature that depends on the memory's weights themselves. When the weights grow, the curvature grows, the next gradient step makes them grow further, and they tend to infinity within a single forward pass. A simple design rule prevents it: bound the size of each write and keep a positive forgetting rate. Orthogonalising the write without bounding its size is not enough. The second is collapse. The memory stays finite but loses its diversity: almost all its writes end up pointing in the same direction, and the state uses only a small part of its dimensions. This collapse is learned during training, and the model's prediction loss barely moves while it happens. Collapse has a cost: after a long stream, a collapsed memory stores fewer key-value pairs than a healthy memory. The prediction loss signals neither divergence nor collapse. The rank of the memory state does signal collapse, at the cost of one singular value decomposition.",
+    "pdf_url": "https://arxiv.org/pdf/2612.29065v1",
+    "published": "2026-12-17T16:22:51Z",
+    "fetched_at": "2026-12-18T04:39:10.672421"
   },
   {
-    "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
+    "title": "NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization",
     "authors": [
-      "Wenzhe Gu",
-      "Jiawei Liu",
-      "Shaokang Dong",
-      "Jingze Song",
-      "Longfei Liao",
-      "Hongwei Yuan",
-      "Shangge Liu",
-      "Yukun Chen",
-      "Minjin Xie",
-      "Ziting Li",
-      "Minghang Deng",
-      "Xiyang Du",
-      "Xianhui Lin",
-      "Qian Feng",
-      "Borui Kang",
-      "Weihong Lin",
-      "Peng Zhang"
+      "Leyi Zhu"
     ],
-    "abstract": "Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine whether the source text contains a match for a given target, and how many matching spans exist and where they occur. We introduce LingDT-Decision-Extract, which extends candidate matching to token-level membership prediction. We develop competitive and non-competitive decision heads: the former assigns each token to at most one target, while the latter accommodates overlapping spans across targets. Both recover source spans in a single backbone forward pass. We investigate whether sequence-level judgment and token-level localization benefit from jointly learning a decision-layer matching function. Under non-competitive inside-outside (IO) labeling, we compare UniDecision, which unifies query and key projections across granularities, with SepDecision, which uses task-specific decision heads. With extraction-only supervised fine-tuning, SepDecision attains higher extraction Macro-F1 on three of four backbones; sequence-level supervision reverses the ranking on all three. Averaged across the four backbones, UniDecision moves from a 1.88-point deficit to a 3.27-point advantage. We further propose Structured Decision Post-Training (SDPT), which first optimizes complete extraction predictions via reward-guided learning and then refines local membership decisions using a teacher's label distributions. Relative to joint supervised fine-tuning, SDPT improves extraction Macro-F1 and Micro-F1 by averages of 3.24 and 3.01 points across eight configurations of the 4B and Tiny backbones. Although both stages train exclusively on extraction data and select models by extraction performance, mean single-choice accuracy improves in all eight configurations, with an average gain of 0.57 points.",
-    "pdf_url": "https://arxiv.org/pdf/2612.26357v1",
-    "published": "2026-12-16T10:58:40Z",
-    "fetched_at": "2026-12-17T05:11:49.365080"
+    "abstract": "Standard low-distortion surface parameterization solvers such as SLIM and Composite Majorization rely on CPU sparse direct factorizations, whose fill-in scales superlinearly with mesh resolution (O(N^1.5-N^2)). Matrix-free GPU alternatives---including diagonal Newton steps, L-BFGS, and 1-hop graph neural optimizers---execute in O(N) time per iteration, but converge slowly on curved surfaces because Tutte-collapsed triangles create severe local stiffness jumps (~10^16) while 1-hop stencils diffuse low-frequency error slowly across large mesh diameters. We study a matrix-free multilevel framework built around two complementary components: (1) a seam-triangle diagonal Galerkin BPX preconditioner, and (2) NePO (Neural Parameterization Optimizer), an unsupervised learned multigrid optimizer trained solely on small synthetic grids (14x14 to 38x38, <= 2.7K faces). Under piecewise-constant cluster prolongation, translation invariance of finite-element gradients cancels every interior triangle, so the exact 2x2 block diagonal of P^T H_FEM P across all hierarchy levels reduces to O(F) scatter additions over seam triangles alone, reusing fine-level SVDs with zero sparse matrices and zero interior cluster shear. Paired with median-scale H^{-1/2} whitening, radial asinh compression, SO(2)-equivariant V-cycle blocks, per-vertex inversion truncation (Local-LIT), and directional boundary truncation (Planar-DAT), a 113.7K-parameter model trained in 823 s generalizes zero-shot across unseen real meshes, ARAP distortion, and foldover untangling. Project page and interactive demo: https://zlyfunction.github.io/nepo/ . Code: https://github.com/zlyfunction/nepo . Developed in collaboration with Google Gemini.",
+    "pdf_url": "https://arxiv.org/pdf/2612.29053v1",
+    "published": "2026-12-17T16:17:15Z",
+    "fetched_at": "2026-12-18T04:39:10.672433"
   },
   {
-    "title": "Neural Control of Nonlinear Systems with Guaranteed Stability via Direct Parameterization and Lipschitz Bound",
+    "title": "Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians",
     "authors": [
-      "Tien Dat Vu",
-      "Phuong Tung Pham",
-      "Quoc Chi Nguyen"
+      "Mingran Kong",
+      "Bartomeu Monserrat"
     ],
-    "abstract": "In this study, we address a challenging question in learning-based control: how to employ a neural controller for nonlinear systems while still guaranteeing stability of the system. This study introduces an entirely new training approach for feedforward neural networks, which can be applied to various training techniques in machine learning, such as reinforcement learning, imitation learning, and several classes of supervised and unsupervised learning in general. The employed architecture consists of a baseline controller that ensures the stability of the nominal system, although its control performance is not sufficiently high. A neural correction signal is added to improve the control performance. However, the neural network cannot be trained freely, but must be subject to the stability conditions of the nonlinear system, which constitute physics-based constraints. A greater challenge arises from the fact that training under constraints is not a straightforward problem in machine learning. We overcome this challenge by parameterizing the neural network weights as functions of free variables, such that regardless of how these free variables change, the entire network always satisfies the prescribed constraints. In other words, we develop a new methodology that starts from prescribed conditions and redesigns the neural network such that its evolution throughout the learning process inherently satisfies these conditions. A nonlinear example is presented to validate the performance of the neural controller.",
-    "pdf_url": "https://arxiv.org/pdf/2612.26351v1",
-    "published": "2026-12-16T10:53:42Z",
-    "fetched_at": "2026-12-17T05:11:49.365103"
+    "abstract": "Machine-learned Kohn-Sham Hamiltonians can bypass costly self-consistent density functional theory (DFT) calculations, but their practical use requires identifying predictions with large errors that should be recomputed with DFT. In this work, we introduce HIVE (Hamiltonian Iterative Velocity Estimator), an equivariant Hamiltonian prediction model that also provides an error ranking that needs no field evaluations beyond the prediction rollout. During training, the model sees one randomly sampled point on a deterministic path from zero to the target Hamiltonian. At inference, we repeatedly apply the same field to its evolving Hamiltonian prediction, a process we call the rollout. With this strategy, averaging the stepwise estimates gives the final Hamiltonian, while their dispersion provides a label-free score for ranking likely failures. We test HIVE across four periodic benchmarks with PBE and HSE06 labels, and the results improve the best reported Hamiltonian mean absolute error on three and match it on the fourth. More steps improve accuracy without retraining, mainly because the finer rollout produces better estimates rather than because averaging cancels noise. On newly DFT-labelled structural shifts, the dispersion ranks per-structure error with Spearman correlations of 0.98-0.99 across all three PBE systems. Overall, HIVE provides both an accurate Hamiltonian prediction and a practical uncertainty signal without training a separate model.",
+    "pdf_url": "https://arxiv.org/pdf/2612.29050v1",
+    "published": "2026-12-17T16:16:30Z",
+    "fetched_at": "2026-12-18T04:39:10.672446"
   },
   {
-    "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
     "authors": [
-      "Wenshuai Yao",
-      "Yuannuo Feng",
-      "Yizhe Chen",
-      "Wenyong Zhou"
+      "Yuanhao Guo",
+      "Junhao Tan",
+      "Hejun Zhang",
+      "Boxuan Dong",
+      "Bin Xiao",
+      "Junyi Hu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
     ],
-    "abstract": "Looped Transformers increase effective depth by applying the same layers repeatedly to each token. A prediction from an early loop lets the model start processing the next token while later loops finish the current one. Predicting several tokens at once could hide more decoding latency, but an early error invalidates every subsequent prediction along the same path. We introduce LoopFlash, a self-speculative decoder that applies trained low-rank adapters only at temporary noise positions, enabling the target model's own shallow loops to predict multiple future tokens in parallel. When a suffix repeats, LoopFlash instead copies its earlier continuation from the request history. The frozen target verifies both types of draft at full depth. On Ouro-1.4B, when no history match is found, our shallow drafter correctly predicts an average of 4.56 consecutive tokens beyond the first prediction, out of seven additional tokens. Across five models and five benchmarks, LoopFlash achieves geometric mean speedups of $5.56$--$13.24\\times$ over greedy autoregression and $2.03$--$2.51\\times$ over dual-proposal LoopSpec.",
-    "pdf_url": "https://arxiv.org/pdf/2612.26350v1",
-    "published": "2026-12-16T10:53:29Z",
-    "fetched_at": "2026-12-17T05:11:49.365115"
+    "abstract": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a $π$-style VLA based on $π_{0.5}$. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On $π$-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by $7.74$ to $9.47\\times$ and the full policy by $1.19$ to $1.98\\times$ at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.",
+    "pdf_url": "https://arxiv.org/pdf/2612.29037v1",
+    "published": "2026-12-17T16:11:43Z",
+    "fetched_at": "2026-12-18T04:39:10.672465"
   }
 ]
