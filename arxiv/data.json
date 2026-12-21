@@ -1,71 +1,70 @@
 [
   {
-    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+    "title": "Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery",
     "authors": [
-      "Connor Dunlop",
-      "Pinar Yanardag"
+      "Vincent Fagnon",
+      "Imed Kacem",
+      "Giorgio Lucarelli",
+      "Jean-Marc Nicod",
+      "Veronika Rehn-Sonigo"
     ],
-    "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
-    "pdf_url": "https://arxiv.org/pdf/2612.29448v1",
-    "published": "2026-12-17T18:59:58Z",
-    "fetched_at": "2026-12-20T04:16:53.000070"
+    "abstract": "Powering computing platforms with renewable energy only is a way to reduce their carbon footprint. However, renewable energy is intermittent by nature: solar panels, for instance, produce energy only during the day, when machines can run. This paper addresses the non-preemptive scheduling of independent tasks on identical machines supplied only by solar panels and by a battery, with the objective of minimizing the number of day/night phases needed to complete all the tasks. Without battery, a task has to be completed before the end of the day, and the problem is Bin Packing. Since the tasks cannot be interrupted, part of the energy produced at the end of each day is usually wasted; a battery stores this energy and thus relaxes the problem. The battery is viewed as a resource augmentation: the algorithms may use it, but they are compared to the optimum without battery. A mixed integer linear program is given for a general battery, and a complexity map is drawn according to the capacity of the battery, its efficiency and the number of machines. With a lossy battery, the battery does not help in the worst case, whatever its capacity: no polynomial algorithm has an absolute approximation ratio below 3/2 on one machine, or below 2 on a fixed number of at least two machines, unless P=NP, and these bounds are reached by an algorithm that ignores the battery. With a lossless battery, we propose an optimal greedy algorithm using a \\emph{large} battery capacity, and, for any capacity that is a constant fraction of the day, polynomial algorithms whose ratio against the optimum without battery is arbitrarily close to 1.",
+    "pdf_url": "https://arxiv.org/pdf/2612.31181v1",
+    "published": "2026-12-18T17:18:42Z",
+    "fetched_at": "2026-12-21T04:45:47.521780"
   },
   {
-    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "title": "Multi-modal Ensemble Machine Learning Frameworks for High-Energy Solar Energetic Particle Event Classification",
     "authors": [
-      "Shravan Venkatraman",
-      "Abdelrahman Shaker",
-      "Rao Muhammad Anwer",
-      "Salman Khan",
-      "Fahad Khan"
+      "Geetha Punukollu",
+      "Kangwoo Yi",
+      "Qin Li",
+      "Haodi Jiang",
+      "Haimin Wang",
+      "Bo Shen"
     ],
-    "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index.",
-    "pdf_url": "https://arxiv.org/pdf/2612.29447v1",
-    "published": "2026-12-17T18:59:58Z",
-    "fetched_at": "2026-12-20T04:16:53.000090"
+    "abstract": "High-energy solar energetic particle (SEP) events pose substantial risks to space exploration infrastructure. Accurately predicting SEP events remains a challenge in space weather forecasting. In this work, we extended an end-to-end ensemble machine learning framework to predict approximately 100 MeV SEP events, using several optimization methods to improve the model's predictive performance. In our framework, we used a multi-modal data approach, including tabular, time series, and polygon data. Using these datasets, we conducted a comprehensive study across individual models and the final ensemble model. The best ensemble model achieved a mean accuracy of 86.48% and a mean TSS of 0.73, while the best model using a single data modality achieved a mean accuracy of 83.71% and a mean TSS of 0.67. This study provides a comparison of classification models based on distinct solar data modalities to demonstrate how utilizing end-to-end ensemble machine learning frameworks leads to measurable improvements in the accuracy of detecting solar energetic particle events. These findings show the importance of optimization in end-to-end ensemble learning pipelines and reinforce the value of multi-modal data integration for advancing space weather prediction.",
+    "pdf_url": "https://arxiv.org/pdf/2612.31177v1",
+    "published": "2026-12-18T17:17:43Z",
+    "fetched_at": "2026-12-21T04:45:47.521798"
   },
   {
-    "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+    "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
     "authors": [
-      "Ritesh Thawkar",
-      "Sara Ghaboura",
-      "Omkar Thawakar",
-      "Salman Khan",
-      "Fahad Shahbaz Khan",
-      "Jorma Laaksonen",
-      "Rao Muhammad Anwer"
+      "Dingyang Lin",
+      "Chenglong Wang",
+      "Yingfeng Luo",
+      "Tong Xiao",
+      "Jingbo Zhu"
     ],
-    "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
-    "pdf_url": "https://arxiv.org/pdf/2612.29446v1",
-    "published": "2026-12-17T18:59:57Z",
-    "fetched_at": "2026-12-20T04:16:53.000105"
+    "abstract": "Web process reward models (WebPRMs) can use candidate actions and their rationales to decide what a web agent should do next. If preferred and rejected actions receive explanations generated under different conditions, rationale wording can reveal the training label. Holding the actions, labels and available explanations fixed, we show that changing how rationale sources are paired with labels changes whether identical test explanations help or hinder judgment. WebContrast tests this effect on 500 pages from 130 websites, each with two goals requiring opposite choices. PreAct reconstructs both candidates' training rationales from the same pre-execution information without seeing the label. In the two-seed comparison, replacing the original training rationales with PreAct rationales increases the accuracy gain from adding fixed test explanations by 5.60 percentage points on Qwen3-8B and 18.75 on Llama-3.1-8B-Instruct. PreAct also completes more closed-loop WebShop tasks with actor rationales, although evaluation with the original Collection rationales favors the original-data models.",
+    "pdf_url": "https://arxiv.org/pdf/2612.31173v1",
+    "published": "2026-12-18T17:13:59Z",
+    "fetched_at": "2026-12-21T04:45:47.521807"
   },
   {
-    "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+    "title": "Easy Scaling with Batched Transformers",
     "authors": [
-      "Jameel Hassan",
-      "Vishal M. Patel"
+      "Yuhang Zhou",
+      "Jianyu Wang",
+      "Xiangjun Fan",
+      "Chong Wang"
     ],
-    "abstract": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.",
-    "pdf_url": "https://arxiv.org/pdf/2612.29443v1",
-    "published": "2026-12-17T18:59:51Z",
-    "fetched_at": "2026-12-20T04:16:53.000115"
+    "abstract": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer with a learned doubly stochastic matrix. Lane count adds a second scaling axis: reducing lanes produces a computationally inexpensive slice with the target's lane shape, measuring loss at the target lane size so only a cross-lane ratio is extrapolated. We show that loss is predictable along both axes, that learning rates transfer across lane counts, and that slices can forecast and monitor a large training run. In a pre-registered test at 4.5B non-embedding parameters, a two-lane slice forecasts the final loss within 1.3 milli-nats (68% band) using 2.4% of target training compute after 14% reusable calibration. At matched non-embedding parameters and tokens, 16-lane models match or beat dense baselines across 76M--4.5B.",
+    "pdf_url": "https://arxiv.org/pdf/2612.31170v1",
+    "published": "2026-12-18T17:12:45Z",
+    "fetched_at": "2026-12-21T04:45:47.521816"
   },
   {
-    "title": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
+    "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
     "authors": [
-      "Stefan Pelletier",
-      "David Ehrenreich",
-      "Michael R. Line",
-      "Valentina Vaulato",
-      "Matteo Brogi",
-      "Krishna Kanumalla",
-      "Jorge A. Sànchez",
-      "Peter C. B. Smith"
+      "Jeffrey Kent",
+      "Robert Ronan",
+      "Gerasimos Lampouras"
     ],
-    "abstract": "Characterisations of sodium (Na) in exoplanets are nearly synonymous with transit spectroscopy of the 589\\,nm doublet. Meanwhile in thermal emission, the lower planet-to-star flux contrast in the optical makes the doublet challenging to probe. At higher temperatures, however, additional atomic transitions become accessible in the near-infrared where the flux contrast is more favourable. To investigate the feasibility of detecting Na in exoplanetary atmospheres via emission spectroscopy in the near-infrared. We analyse previously published IGRINS dayside observations of the hot giant exoplanets WASP-77\\,A\\,b, WASP-121\\,b and WASP-189\\,b, and apply the cross-correlation method to search for Na signals in the $H$ and $K$-bands. In addition to H$_2$O and CO detected on all three planets, we find Na emission signals in the atmospheres of the ultra-hot Jupiters WASP-121\\,b and WASP-189\\,b, but not in the hot Jupiter WASP-77\\,A\\,b. While H$_2$O and CO are well-matched by forward models, the observed Na signals are both stronger than expected and redshifted. While the continuous wavelength coverage of IGRINS enables two prominent Na near-infrared doublets at 2.207 and 2.337\\,$μ$m to be detected, similar observations with CRIRES+ in K2166 mode notably cannot reproduce the Na detection on WASP-121b due to key spectral features falling in wavelength gaps. Dayside observations of Na spectral features in the near-infrared provide an alternative avenue for probing Na in exoplanets beyond the 589\\,nm doublet. This novel characterisation of Na lines forming deeper in the atmosphere where ionisation and NLTE effects are less significant opens new possibilities for learning about planetary climate, composition, and chemistry.",
-    "pdf_url": "https://arxiv.org/pdf/2612.29439v1",
-    "published": "2026-12-17T18:59:43Z",
-    "fetched_at": "2026-12-20T04:16:53.000129"
+    "abstract": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file sets the world, and a clock mode sets how much time passes while each agent decides. Task modifiers include limited sight, messaging, a changing economy, threats that require joint action and a covertly harmful teammate; each can be compared with a reference scenario. Each seat on the team can be held by a language model, a trained policy, a scripted program or a person. In experiments with six language models, behavior measures show that models can survive threats without repelling them jointly, a distinction survival scores alone miss. On a fast supply task, longer delays reduce survival even when drawn independently of the current decision. The simulator, scenarios, adapters and run records are open source.",
+    "pdf_url": "https://arxiv.org/pdf/2612.31169v1",
+    "published": "2026-12-18T17:12:45Z",
+    "fetched_at": "2026-12-21T04:45:47.521823"
   }
 ]
