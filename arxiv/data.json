@@ -1,70 +1,69 @@
 [
   {
-    "title": "Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery",
+    "title": "The Direction of Feedback Can Determine Online Learnability",
     "authors": [
-      "Vincent Fagnon",
-      "Imed Kacem",
-      "Giorgio Lucarelli",
-      "Jean-Marc Nicod",
-      "Veronika Rehn-Sonigo"
+      "Shaoang Li",
+      "Jian Li"
     ],
-    "abstract": "Powering computing platforms with renewable energy only is a way to reduce their carbon footprint. However, renewable energy is intermittent by nature: solar panels, for instance, produce energy only during the day, when machines can run. This paper addresses the non-preemptive scheduling of independent tasks on identical machines supplied only by solar panels and by a battery, with the objective of minimizing the number of day/night phases needed to complete all the tasks. Without battery, a task has to be completed before the end of the day, and the problem is Bin Packing. Since the tasks cannot be interrupted, part of the energy produced at the end of each day is usually wasted; a battery stores this energy and thus relaxes the problem. The battery is viewed as a resource augmentation: the algorithms may use it, but they are compared to the optimum without battery. A mixed integer linear program is given for a general battery, and a complexity map is drawn according to the capacity of the battery, its efficiency and the number of machines. With a lossy battery, the battery does not help in the worst case, whatever its capacity: no polynomial algorithm has an absolute approximation ratio below 3/2 on one machine, or below 2 on a fixed number of at least two machines, unless P=NP, and these bounds are reached by an algorithm that ignores the battery. With a lossless battery, we propose an optimal greedy algorithm using a \\emph{large} battery capacity, and, for any capacity that is a constant fraction of the day, polynomial algorithms whose ratio against the optimum without battery is arbitrarily close to 1.",
-    "pdf_url": "https://arxiv.org/pdf/2612.31181v1",
-    "published": "2026-12-18T17:18:42Z",
-    "fetched_at": "2026-12-21T04:45:47.521780"
+    "abstract": "We study prediction with expert advice under temporal feedback graphs, in which each decision may use the gains of a prescribed set of other rounds. We show that reversing every observation, while preserving the same pairs of linked rounds, can change whether no-regret learning is possible. We construct acyclic graphs on $n$ rounds with two experts for which one direction forces regret at least $n/24$, while the reverse admits $o(n)$ regret. This separation exposes a limitation of the order-based approach of Gatmiry and Schneider (2024). Their upper bound can exceed the minimax regret by an unbounded factor, and their algorithm can incur linear regret on learnable acyclic graphs. We further show that on triangle-free graphs of maximum degree at most $Δ$, the largest ratio between the regrets of the two directions is $Θ(Δ^{1/4})$, even at arbitrarily large prescribed girth. Our proofs characterize regret as the error of simulating a hidden comparator and use a construction that hides a single bit in one direction, while in the other each round can average the gains of rounds that resemble it.",
+    "pdf_url": "https://arxiv.org/pdf/2612.33697v1",
+    "published": "2026-12-20T22:17:29Z",
+    "fetched_at": "2026-12-22T06:00:11.017538"
   },
   {
-    "title": "Multi-modal Ensemble Machine Learning Frameworks for High-Energy Solar Energetic Particle Event Classification",
+    "title": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera",
     "authors": [
-      "Geetha Punukollu",
-      "Kangwoo Yi",
-      "Qin Li",
-      "Haodi Jiang",
-      "Haimin Wang",
-      "Bo Shen"
+      "Qing Cheng",
+      "Binyu Fang",
+      "Clemens Heckmann",
+      "Julian J. Zirbel",
+      "Aymeric Fleith",
+      "Daniel Cremers",
+      "Niclas Zeller"
     ],
-    "abstract": "High-energy solar energetic particle (SEP) events pose substantial risks to space exploration infrastructure. Accurately predicting SEP events remains a challenge in space weather forecasting. In this work, we extended an end-to-end ensemble machine learning framework to predict approximately 100 MeV SEP events, using several optimization methods to improve the model's predictive performance. In our framework, we used a multi-modal data approach, including tabular, time series, and polygon data. Using these datasets, we conducted a comprehensive study across individual models and the final ensemble model. The best ensemble model achieved a mean accuracy of 86.48% and a mean TSS of 0.73, while the best model using a single data modality achieved a mean accuracy of 83.71% and a mean TSS of 0.67. This study provides a comparison of classification models based on distinct solar data modalities to demonstrate how utilizing end-to-end ensemble machine learning frameworks leads to measurable improvements in the accuracy of detecting solar energetic particle events. These findings show the importance of optimization in end-to-end ensemble learning pipelines and reinforce the value of multi-modal data integration for advancing space weather prediction.",
-    "pdf_url": "https://arxiv.org/pdf/2612.31177v1",
-    "published": "2026-12-18T17:17:43Z",
-    "fetched_at": "2026-12-21T04:45:47.521798"
+    "abstract": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems built on it stop at sparse odometry, and Gaussian splatting SLAM, which delivers dense and renderable maps, has no metric scale from a single camera. We present MPGS-SLAM, the first online metric Gaussian splatting SLAM for a single focused plenoptic camera. The plenoptic depth enters a metric bundle adjustment, a learned dense bundle adjustment with the depth as metric anchors, so poses and map are metric in every stage, and one scale per keyframe stops the depth's errors from bending the trajectory. This holds only if the depth's error is treated by its structure rather than as noise, so we model it hierarchically: a systematic bias calibrated once per camera, a per-frame scale error removed online by metric scale alignment while the prior's absolute scale is kept, and per-pixel noise entered as a weight. Guarded bundle-adjustment steps keep tracking stable on fast and low-texture stretches, where the image offers little to match and the depth few anchors. On LiFMCR, MPGS-SLAM lowers the metric trajectory error against the plenoptic odometry PRISM-VO from 84.86 to 7.06 mm, and from 413.97 to 11.55 mm on hard sequences, and it carries over to the SSPVO dataset. We also introduce LiFLab, to our knowledge the first dataset on which the depth of a plenoptic SLAM map can be evaluated against a reference depth sensor. On its four recordings MPGS-SLAM has the lowest trajectory error and the lowest depth error without scaling.",
+    "pdf_url": "https://arxiv.org/pdf/2612.33696v1",
+    "published": "2026-12-20T22:14:45Z",
+    "fetched_at": "2026-12-22T06:00:11.017564"
   },
   {
-    "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
+    "title": "Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs",
     "authors": [
-      "Dingyang Lin",
-      "Chenglong Wang",
-      "Yingfeng Luo",
-      "Tong Xiao",
-      "Jingbo Zhu"
+      "Hugo Malard",
+      "Michel Olvera",
+      "Prem Seetharaman",
+      "Slim Essid",
+      "Gaël Richard",
+      "Juan Pablo Bello",
+      "Stéphane Lathuilière"
     ],
-    "abstract": "Web process reward models (WebPRMs) can use candidate actions and their rationales to decide what a web agent should do next. If preferred and rejected actions receive explanations generated under different conditions, rationale wording can reveal the training label. Holding the actions, labels and available explanations fixed, we show that changing how rationale sources are paired with labels changes whether identical test explanations help or hinder judgment. WebContrast tests this effect on 500 pages from 130 websites, each with two goals requiring opposite choices. PreAct reconstructs both candidates' training rationales from the same pre-execution information without seeing the label. In the two-seed comparison, replacing the original training rationales with PreAct rationales increases the accuracy gain from adding fixed test explanations by 5.60 percentage points on Qwen3-8B and 18.75 on Llama-3.1-8B-Instruct. PreAct also completes more closed-loop WebShop tasks with actor rationales, although evaluation with the original Collection rationales favors the original-data models.",
-    "pdf_url": "https://arxiv.org/pdf/2612.31173v1",
-    "published": "2026-12-18T17:13:59Z",
-    "fetched_at": "2026-12-21T04:45:47.521807"
+    "abstract": "Encoder-free omnimodal models use a shared model for audio-visual representation learning and language processing. This end-to-end design adapts perceptual features to downstream tasks without coordinating separate modality networks. However, long sequences of raw audio and visual tokens make inference costly. Pruning could reduce this cost, but existing methods expect pre-encoded features and a clear encoder boundary; encoder-free models provide neither. We find that effective pruning must jointly consider modality ordering, which controls causal information flow, and depth-dependent token allocation, which follows changing token roles. These findings yield a training-free strategy that improves the accuracy-compute trade-off, retaining near-dense accuracy at roughly half the compute cost. They also allow for more effective adaptations of existing pruning methods to encoder-free models.",
+    "pdf_url": "https://arxiv.org/pdf/2612.33695v1",
+    "published": "2026-12-20T22:11:28Z",
+    "fetched_at": "2026-12-22T06:00:11.017581"
   },
   {
-    "title": "Easy Scaling with Batched Transformers",
+    "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
     "authors": [
-      "Yuhang Zhou",
-      "Jianyu Wang",
-      "Xiangjun Fan",
-      "Chong Wang"
+      "Yuvraj Sehgal",
+      "Sneh Patel",
+      "Mahsa Panahandeh",
+      "Naser Ezzati-Jivan"
     ],
-    "abstract": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer with a learned doubly stochastic matrix. Lane count adds a second scaling axis: reducing lanes produces a computationally inexpensive slice with the target's lane shape, measuring loss at the target lane size so only a cross-lane ratio is extrapolated. We show that loss is predictable along both axes, that learning rates transfer across lane counts, and that slices can forecast and monitor a large training run. In a pre-registered test at 4.5B non-embedding parameters, a two-lane slice forecasts the final loss within 1.3 milli-nats (68% band) using 2.4% of target training compute after 14% reusable calibration. At matched non-embedding parameters and tokens, 16-lane models match or beat dense baselines across 76M--4.5B.",
-    "pdf_url": "https://arxiv.org/pdf/2612.31170v1",
-    "published": "2026-12-18T17:12:45Z",
-    "fetched_at": "2026-12-21T04:45:47.521816"
+    "abstract": "Cloud platforms run AI coding agents in containers with fixed CPU and memory limits, from two vCPUs down to a quarter of a core. An agent waits for a remote language model for much of each run, so the size of its container matters less than for other workloads. It is not known where such limits start to cost, how much of the cost reaches the user, or what the limits do to the agent. We ran Claude Code 2,199 times on four cloud VMs with 2, 4 and 8 vCPUs, and recorded kernel traces for almost every run. The runs cover ten kinds of system limits and eleven real SWE-bench tasks at platform container sizes. First, each limit has a breaking point and one of three shapes: a smooth rise, a sudden cliff, or a crash. Second, the model wait dilutes the cost, as Amdahl's law predicts. At a quarter of a core, the agent's work on the machine takes 3.9 to 4.8 times longer, but the user waits only 1.8 to 2.6 times longer. The dilution is weaker on tasks with heavy test suites, where the machine's share of a run reaches 73%. Kernel traces show that a CPU quota adds waiting, not work, so a simple formula estimates its cost. A replay of runs with no limit also covers disk limits, and predicts the run time within a median 6.9% on 89 held-out settings. Third, some failures appear only with live agents. The agent crashes when the process limit is at or below the number of threads that its runtime keeps alive. When a test needs most of a memory limit, the kernel kills the test and then, in 9 of 20 runs, the agent itself, and the user gets no message. Giving the tools their own memory cgroup removed these kills in our tests. A smaller model also did extra work when a test printed a slow run time. A check with two other agents, OpenHands and Codex, shows the same mechanism, but the best prediction depends on the agent. We give sizing rules for platform builders and release the dataset and tools.",
+    "pdf_url": "https://arxiv.org/pdf/2612.33685v1",
+    "published": "2026-12-20T21:45:40Z",
+    "fetched_at": "2026-12-22T06:00:11.017595"
   },
   {
-    "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+    "title": "Operator-Norm Robust LASSO: A Precise Analysis and an AMP-style Algorithm",
     "authors": [
-      "Jeffrey Kent",
-      "Robert Ronan",
-      "Gerasimos Lampouras"
+      "Vikrant Malik",
+      "Babak Hassibi"
     ],
-    "abstract": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file sets the world, and a clock mode sets how much time passes while each agent decides. Task modifiers include limited sight, messaging, a changing economy, threats that require joint action and a covertly harmful teammate; each can be compared with a reference scenario. Each seat on the team can be held by a language model, a trained policy, a scripted program or a person. In experiments with six language models, behavior measures show that models can survive threats without repelling them jointly, a distinction survival scores alone miss. On a fast supply task, longer delays reduce survival even when drawn independently of the current decision. The simulator, scenarios, adapters and run records are open source.",
-    "pdf_url": "https://arxiv.org/pdf/2612.31169v1",
-    "published": "2026-12-18T17:12:45Z",
-    "fetched_at": "2026-12-21T04:45:47.521823"
+    "abstract": "In sparse signal recovery, uncertainty in the sensing matrix can significantly affect the estimator, even when the measurement noise is small. An approach to alleviate this issue is robust regression, which minimizes the worst-case residual over bounded perturbations of the data matrix. In this work, we use the Convex Gaussian Min-max Theorem (CGMT) to study an operator-norm robust LASSO for sparse linear regression with adversarial uncertainty in the measurement operator. The analysis yields a precise characterization of the asymptotic error of such robust estimators. Furthermore, the CGMT stationarity equations reveal a finite-dimensional fixed point for the robust estimator. While standard first-order methods can solve the robust objective, this fixed point naturally yields a nonseparable AMP-style algorithm for computing the robust estimator. Numerical experiments demonstrate that our scalar prediction captures the error trend under isotropic attacks, and that the derived iteration matches the optimal objective values of standard solvers like FISTA and PDHG in substantially fewer iterations.",
+    "pdf_url": "https://arxiv.org/pdf/2612.33678v1",
+    "published": "2026-12-20T21:37:22Z",
+    "fetched_at": "2026-12-22T06:00:11.017607"
   }
 ]
