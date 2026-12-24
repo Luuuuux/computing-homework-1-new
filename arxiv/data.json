@@ -1,79 +1,69 @@
 [
   {
-    "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis",
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
     "authors": [
-      "Suhyeon Ha",
-      "Woobin Im",
-      "Woo Jae Kim",
-      "Joonsung Jeon",
-      "Sooel Son",
-      "Sung-eui Yoon"
+      "Yen-Jen Wang",
+      "Shuying Deng",
+      "Haozhe Jiang",
+      "S. Shankar Sastry",
+      "Haozhi Qi",
+      "Pieter Abbeel"
     ],
-    "abstract": "Recent advances in 3D scene synthesis based on Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) raise concerns about their potential misuse in fraudulent operations, such as deepfake crimes involving photorealistic yet malicious face swapping and scene manipulation. To counter this threat, we first ask whether rendered imagery carries an intrinsic spectral characteristic that separates it from camera-captured photographs. Our analysis across various NeRF/3DGS methods reveals that rendered images exhibit broad and variable spectral discrepancies, enabling reliable real-vs-rendered classification. Second, building on these spectral cues, we demonstrate unmodified renders can be distinguished from manipulated ones across both NeRF and 3DGS editing methods. To this end, we propose the first approach for learning compact one-dimensional spectral distributions, dubbed 3D-Forensics, a lightweight spectral framework. On the real-vs-rendered task, our detector reaches a mean accuracy of 95.06%; on the rendered-vs-edited task, it attains 92.26% mean accuracy. We further propose a new benchmark tailored for NeRF/3DGS image forensics comprising 3D-Rends, an 8k real-vs-rendered dataset across 72 scenes, and 3D-Fakes, a 6k rendered-vs-edited dataset across 12 scenes, highlighting the promise of spectral analysis for preventing the misuse of photorealistic 3D synthesis.",
-    "pdf_url": "https://arxiv.org/pdf/2612.37198v1",
-    "published": "2026-12-22T14:42:27Z",
-    "fetched_at": "2026-12-23T05:24:24.544257"
+    "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+    "pdf_url": "https://arxiv.org/pdf/2612.39768v1",
+    "published": "2026-12-23T18:59:52Z",
+    "fetched_at": "2026-12-24T05:28:54.651364"
   },
   {
-    "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+    "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
     "authors": [
-      "Yufei Chen",
-      "Yukun Zhao",
-      "Lingyong Yan",
-      "Shuaiqiang Wang",
-      "Dawei Yin",
-      "Pengjie Ren",
-      "Zhumin Chen",
-      "Maarten de Rijke",
-      "Zhaochun Ren"
+      "Jiawei Shan",
+      "Chi-Shian Dai",
+      "Jiwei Zhao"
     ],
-    "abstract": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during on-policy training. To address both issues, we propose hindsight-informed on-policy distillation (HI-OPD), which pairs standard OPD supervision as an imitation term with calibrated turn-level hindsight credit from the teacher based on the complete trajectory and outcome as a progress term and balances them through a dynamic imitation weight. In the early stage of training, the imitation term dominates so the student improves by imitating the teacher; as the student grows stronger and samples effective actions more frequently, the imitation weight reduces imitation and the progress term takes the lead. Building on the more reliable supervision provided by the teacher from complete trajectory information, the dynamic imitation weight of HI-OPD improves the student's basic capability while preserving its own exploration space. Across Qwen3-0.6B, 1.7B, and 4B on ALFWorld, WebShop, and ScienceWorld, HI-OPD outperforms reinforcement learning (RL) and OPD baselines overall and surpasses the 30B teacher across all three benchmarks at 4B. Ablations and analyses further verify its effectiveness.",
-    "pdf_url": "https://arxiv.org/pdf/2612.37194v1",
-    "published": "2026-12-22T14:41:12Z",
-    "fetched_at": "2026-12-23T05:24:24.544283"
+    "abstract": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation involves processing unstructured data such as images or texts. How to make the best use of a limited query budget, namely which units to query and how to use the resulting synthetic labels, remains largely unexplored. In this paper, we propose a principled framework that answers both questions. For any prespecified query strategy, we first derive the optimal way to augment the gold-standard labels with the queried synthetic ones, and show that it achieves the semiparametric efficiency bound. We then derive the optimal query strategy, which takes the form of a water-filling rule that prioritizes units whose synthetic labels are most informative. We construct the resulting estimator and show that it indeed attains the optimal semiparametric efficiency bound. We also characterize the tradeoff between efficiency gain and the budget. Interestingly, our analyses show that, querying only a small fraction of the unlabeled data usually can recover most of the efficiency gain from querying all of them, so exhaustive querying is largely unnecessary. Finally, we conduct simulation studies and an application to remote sensing data to demonstrate the advantages of the proposed framework.",
+    "pdf_url": "https://arxiv.org/pdf/2612.39758v1",
+    "published": "2026-12-23T18:58:51Z",
+    "fetched_at": "2026-12-24T05:28:54.651379"
   },
   {
-    "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+    "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
     "authors": [
-      "Zhengrong Ling",
-      "Jinzhao Yang",
-      "Tsz Ki Gao",
-      "Tianci Yin",
-      "Zhenghao Huang",
-      "Jingwen Liao",
-      "Yanjing Xiao",
-      "Yifeng Tang",
-      "Hao Ren",
-      "Ruijia Zhang",
-      "Baihui You",
-      "Yajing Shen"
+      "Kamrul Hasan"
     ],
-    "abstract": "Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such flexibility remains challenging because the physics governing their behavior is often hidden, changing and different across systems. How can an agent learn enough about the physical world to act effectively beyond familiar conditions? Here we introduce a unified belief-grounded reasoning framework that uses the observed consequences of actions to refine physical beliefs and guide subsequent decisions across different physical systems. We demonstrate this capability using reconfigurable objects with more than 100 quadrillion possible loading arrangements in total, making configuration-specific training impractical. In robotic pushing, the framework achieved 97.1% success, compared with 50.0% for a separately tested geometric heuristic. When mass distribution and surface friction changed during manipulation, the robot adapted through interaction, reducing its median maximum motion-prediction error from 15.5 to 3.1 mm after load relocation while continuing towards its goal. The framework further enabled a robot to unfold a towel in just three flings by refining its physical belief, and to adapt its wiping strategy to an unfamiliar liquid, reducing the detected residue area by 99.68% after five physical passes. These findings suggest a route towards physical intelligence in which agents can act without complete knowledge of the world, continually refine their understanding through interaction, and apply that evolving knowledge across diverse physical systems through a shared reasoning mechanism.",
-    "pdf_url": "https://arxiv.org/pdf/2612.37187v1",
-    "published": "2026-12-22T14:38:53Z",
-    "fetched_at": "2026-12-23T05:24:24.544304"
+    "abstract": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58.6% on one release and falls from 93.7% to 23.6% on another. The sign depends on when the held-out attacks were captured, and one release is almost unaffected, so leaky results cannot be corrected afterwards. On our main testbed, tree ensembles exploit the leak under every input transform we tried, and neural models only under a quantile transform. Fixing the leak does not remove the capture schedule: benign traffic recorded during attacks remains distinguishable in four of the six releases, and detectors exploit this in two. We contribute a leak checker, a reporting checklist and a leak-free unseen-attack baseline for the testbed.",
+    "pdf_url": "https://arxiv.org/pdf/2612.39747v1",
+    "published": "2026-12-23T18:54:28Z",
+    "fetched_at": "2026-12-24T05:28:54.651386"
   },
   {
-    "title": "Fast Distributed $(Δ+1)$-Coloring with Near-Linear Total Communication",
+    "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
     "authors": [
-      "Magnús M. Halldórsson",
-      "Amirhossein Janfaza"
+      "Lennart Röstel",
+      "Johannes Pitz",
+      "Leon Sievers",
+      "Berthold Bäuml"
     ],
-    "abstract": "Fast randomized algorithms for $(Δ+1)$-coloring in the CONGEST model send messages over essentially every edge, so on a graph with $m$ edges their total communication is $Ω(m)$, which can be $Θ(nΔ)$. We show that this is unnecessary. In the $KT_1$ variant of CONGEST with shared randomness, every $n$-vertex graph can be $(Δ+1)$-colored with high probability using $\\widetilde{O}(n)$ bits in total. The algorithm runs in $O(\\log^* n)$ rounds when $Δ\\ge\\log^{2+δ}n$ for a constant $δ>0$, and in $O(\\log^3\\log n)$ rounds otherwise, matching the algorithms of Halldorsson, Nolin, and Tonoyan, which communicate on all edges. This strengthens the answer, implicit in the distributed palette sparsification of Flin et al., to the coloring question of Pai, Pandurangan, Pemmaraju, and Robinson in the shared-randomness setting. Our contribution is the range $Δ\\ge C_\\star\\log^5 n$ for a sufficiently large constant $C_\\star$, where the graph can have $Θ(n^2)$ edges; for smaller $Δ$ the graph has $\\widetilde{O}(n)$ edges and existing algorithms already transmit $\\widetilde{O}(n)$ bits. For large $Δ$, we compute an almost-clique decomposition with $O(n\\log n)$ messages, let each cluster leader learn its full membership list and install two-hop routes through distinct relays, and restrict every color trial to edges on which color lists sampled with shared randomness intersect. Unlike distributed palette sparsification, our algorithm also communicates outside the sparsified graph, while keeping the total communication near-linear.",
-    "pdf_url": "https://arxiv.org/pdf/2612.37184v1",
-    "published": "2026-12-22T14:38:31Z",
-    "fetched_at": "2026-12-23T05:24:24.544315"
+    "abstract": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+    "pdf_url": "https://arxiv.org/pdf/2612.39744v1",
+    "published": "2026-12-23T18:53:43Z",
+    "fetched_at": "2026-12-24T05:28:54.651395"
   },
   {
-    "title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
     "authors": [
-      "Zejian Kang",
-      "Xiangbo Wang",
-      "Xiangru Huang"
+      "Hongbo Zhao",
+      "Fanhu Zeng",
+      "Mingkun Yang",
+      "Fei Zhu",
+      "Zhibo Yang",
+      "Shuai Bai",
+      "Gaofeng Meng",
+      "Zhaoxiang Zhang"
     ],
-    "abstract": "A single camera could let a performer control a remote humanoid without wearing a motion capture suit. Many systems convert the video into a reference, a sequence of poses for the robot to track. Even when the reference closely matches the performer, the robot can take shorter steps, lose the rhythm, or fall. A missed step may originate in a weight shift several commands earlier. We introduce RGBMimic, a policy that maps monocular video features directly to motor commands and learns from the motion they produce. During training, a differentiable world model predicts 20 steps of closed-loop execution. Errors at foot lift or landing propagate back through the controller to refine earlier commands. In simulation on 451 AIST++ clips with cached features, RGBMimic reduces joint angle error by 10.7% and foot lift error by 47.8% relative to the strongest of nine retrained baselines for each metric. In a matched ablation, world model supervision reduces local body position error from 8.03 to 7.32 cm.",
-    "pdf_url": "https://arxiv.org/pdf/2612.37182v1",
-    "published": "2026-12-22T14:37:42Z",
-    "fetched_at": "2026-12-23T05:24:24.544326"
+    "abstract": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pectral \\textbf{A}llocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose capabilities are sensitive to reduced budget. Across both language and vision-language RLVR expert pools, DESA consistently outperforms strong baselines in average accuracy and recovery. Our results identify explicit delivered-energy allocation as a key ingredient for merging RL-trained experts. Code has been released at https://github.com/bjzhb666/DESA.",
+    "pdf_url": "https://arxiv.org/pdf/2612.39741v1",
+    "published": "2026-12-23T18:53:21Z",
+    "fetched_at": "2026-12-24T05:28:54.651407"
   }
 ]
