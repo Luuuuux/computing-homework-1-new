@@ -1,63 +1,71 @@
 [
   {
-    "title": "Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget",
+    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
     "authors": [
-      "Chongyi Wang",
-      "Jiarui Zhu",
-      "Changyu Liu",
-      "Hao Zhou",
-      "Jianshan Yang",
-      "Jian Huang"
+      "Zida Liang",
+      "Wencai Ye",
+      "Wenjin Wu",
+      "Peng Jiang"
     ],
-    "abstract": "In bfloat16 training, FlashAttention processes more tokens per second than PyTorch's Math backend, but Math's gradients can align more closely with a full-precision (FP32) reference. Even when FlashAttention yields lower validation loss than Math in a fixed time, it need not be the best choice for every layer. On Pythia-410M, using Math in just the final three layers beat both uniform backends in the same time. On SmolLM2-360M, the same switch cost nearly as many updates but raised loss relative to FlashAttention. Local gradient errors inside attention were a poor guide to which checkpoints would benefit. Across twelve checkpoints, the five with the highest absolute attention scores before softmax showed the largest loss increases under FlashAttention at equal update counts. Lowering those scores in Pythia-410M's final three layers nearly closed the gap between backends in full-model gradient alignment with FP32. We use gradient alignment to identify the layers on Pythia-410M and to set a peak-score cutoff for reusing that placement on new checkpoints. With the Phi family excluded from calibration, a single forward scan recommended switching Phi-2's final three layers. At matched time, even the worst mixed run on Phi-2 beat the best with either backend alone, both in full-model training and in low-rank adaptation.",
-    "pdf_url": "https://arxiv.org/pdf/2612.44163v1",
-    "published": "2026-12-28T03:08:23Z",
-    "fetched_at": "2026-12-29T06:31:12.345368"
+    "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating $W$ as a direct causal instrument reveals that end-to-end re-embedding through a rank-64 bottleneck (2.5% of 2,560 hidden width) already reaches 66.4% SQuAD and 58.6% GSM8K on matched within-family splits. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
+    "pdf_url": "https://arxiv.org/pdf/2612.47086v1",
+    "published": "2026-12-29T18:10:01Z",
+    "fetched_at": "2026-12-30T05:37:14.679184"
   },
   {
-    "title": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandits",
+    "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
     "authors": [
-      "Teodor V. Marinov"
+      "Xianquan Yan",
+      "Kehan Liu",
+      "Hakan Akgün",
+      "Kenji Kawaguchi",
+      "Ching Hua Lee"
     ],
-    "abstract": "We resolve the COLT 2017 open problem of Agarwal et al. 2017 on oracle-efficient first-order regret bounds for i.i.d. agnostic contextual bandits with $K \\ge 2$ actions and a finite policy class $Π$. Without knowing the horizon $T$ or the optimal policy's cumulative expected loss $L^*$, our algorithm achieves expected regret $O((\\ln(KT))^{3/2}\\sqrt{K(\\ln|Π| + \\ln T)\\, L^*} + K(\\ln|Π| + \\ln(KT))(\\ln(KT))^2)$ using a sublinear expected number of purely nonnegative weighted calls to an offline cost-sensitive classification oracle $O_{\\mathrm{CSC}}$. First, we prove an unconditional lower bound showing that every proper contextual bandit algorithm, even with unlimited computation, suffers $Ω(\\min\\{|Π|, \\sqrt{T}\\})$ regret when $L^* = 0$, establishing that an improper post-context playing rule downweighting small-probability actions is strictly necessary and ruling out standard inverse-propensity weighting for the expected loss. To overcome this obstruction, we minimize a convex potential defined directly in terms of the unobserved conditional expected losses. Pairing this loss-weighted potential with a smooth improper playing rule cancels unobservable losses in its gradient, yielding a bounded, nonnegative importance-weighted gradient estimator that we optimize via online Frank--Wolfe.",
-    "pdf_url": "https://arxiv.org/pdf/2612.44162v1",
-    "published": "2026-12-28T03:08:11Z",
-    "fetched_at": "2026-12-29T06:31:12.345387"
+    "abstract": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answer. Across 16 two-layer transformers trained from different seeds and tested halfway through training, adding a false witness raises the mean rate of following the incorrect suggestion, from 20.1% to 41.3%. Activation patching identifies the attention mechanism behind this effect. Query-key matching favors the irrelevant entity, and its value vector supplies the answer. Replacing the query alone can recover the correct answer. Models become accurate on inputs without suggestions before they learn to resist incorrect suggestions. In matched training experiments, giving each entity access to its own final answer in the first attention layer raises accuracy under incorrect suggestions from 38.3% to 98.9%. The false-witness effect also appears in 12 pretrained language models. In Qwen3-14B, one irrelevant record raises the rate of following an incorrect suggestion from 57.1% to 91.3% despite 99.5% accuracy without suggestions. Interventions in two language models show the same roles for queries and keys.",
+    "pdf_url": "https://arxiv.org/pdf/2612.47085v1",
+    "published": "2026-12-29T18:09:46Z",
+    "fetched_at": "2026-12-30T05:37:14.679210"
   },
   {
-    "title": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You",
+    "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
     "authors": [
-      "Yixi Liu",
-      "Haoyu Gao"
+      "Dario Garigliotti",
+      "Bjarte Johansen",
+      "Jakob Vigerust Kallestad",
+      "Jan Arne Telle"
     ],
-    "abstract": "Standard automation models compare machine prices with posted wages, yet certified human output also incurs undetected adversarial losses and ongoing verification overhead. We formalize the Malice Floor ($M_{\\min} > 0$), a strictly positive lower bound on effective human unit cost caused by self-interested worker gaming and persistent checking bills. At a fixed positive wage, those non-wage costs add a fraction $τ$ to payroll and advance replacement parity by $\\log_2(1+τ)$ halvings under exponential machine decline. When wages and monitoring designs adjust jointly, the Malice Floor is the infimum across all admissible contracts, below which even unpaid labor costs more than automation. We characterize when this floor remains strictly positive and show that a recurring human-review bill ($M_R = q_R u_R$ for review share $q_R$ and unit review cost $u_R$) stalls replacement once $M_R \\ge M_{\\min}$. Under independent majority voting near random guessing, how accuracy responds to pay determines whether total voting cost vanishes at zero wage. We calibrate this wedge across nine work categories; in our anonymous micro-task benchmark (USD 2/hr at 200 tasks/hr), one-second screening at USD 8/hr exceeds the wage once usable share drops below 22.22%. Because these thresholds price output under specified protocols, realized adoption also depends on task substitutability and rival employers' choices.",
-    "pdf_url": "https://arxiv.org/pdf/2612.44159v1",
-    "published": "2026-12-28T03:05:28Z",
-    "fetched_at": "2026-12-29T06:31:12.345401"
+    "abstract": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. A rigorous experimentation is carried out over a test collection of realistic cases from industrial governance documentation in energy domain, dedicatedly built for this work. We verify the tendency of LLMs to sufficiently align with persuasive statements, where sycophancy phenomena manifests as a double-edge sword. While it enables incorporating domain-specific external knowledge into an LLM to complement its powerful generative abilities, it also allows for undesired manipulation of the generated response, either malicious or unintentional. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.",
+    "pdf_url": "https://arxiv.org/pdf/2612.47078v1",
+    "published": "2026-12-29T18:06:09Z",
+    "fetched_at": "2026-12-30T05:37:14.679224"
   },
   {
-    "title": "What Does a Fixed Probe Measure? Embedding Scale and Class Counts in Few-Shot Evaluation",
+    "title": "Toward Calibrating Mental Models of LLM-Infused Search through Onboarding",
     "authors": [
-      "Xinyi Shi"
+      "Huang Oliver",
+      "Kazemitabaar Majeed",
+      "Wang April"
     ],
-    "abstract": "Text benchmarks often compare encoders by fitting a classifier to each encoder's output. On a task about proposed bills, 19 of 24 encoders tie at 70.4% accuracy because the classifier always predicts the more frequent answer. We derive a sufficient condition under which the vectors vary too little to overcome the score advantage of a more frequent class. Across 16 datasets the classifier omits the class given two examples in 2,599 of 2,600 fits. The bound explains 1,900 omissions without test labels. After standardizing the vectors and balancing class weights, we correct for uncertainty in class centers by changing only the intercepts. Mean accuracy rises from 46.32% to 50.79%, while mean recall for the classes with the most examples falls by 10.99 percentage points.",
-    "pdf_url": "https://arxiv.org/pdf/2612.44156v1",
-    "published": "2026-12-28T03:02:59Z",
-    "fetched_at": "2026-12-29T06:31:12.345412"
+    "abstract": "Information seeking requires choosing what to look for and which sources to use. LLM-infused search now makes these choices for users, out of their sight. On controversial topics where no single answer is correct, these choices depend heavily on how users word their questions. Prior work has found that LLM-infused search widens the gap between people with different views more than traditional search does. People write more prompts that lean toward their own view, and judge what they find more one-sidedly. This gap builds up from individual searches. Users carry over misconceptions from traditional search, such as assuming that their own wording is neutral, and these need calibration. We propose a brief onboarding workflow, completed before users rely on LLM-infused search in everyday use, in which users experience this selective exposure, see how it shifts their own and others' opinions, and learn how their wording shapes what a response covers. We envision that calibrating mental models at the individual level can narrow the gap at the collective level. In this paper, we argue why such onboarding could calibrate users' mental models of LLM-infused search, and outline the challenges and open questions in designing it.",
+    "pdf_url": "https://arxiv.org/pdf/2612.47068v1",
+    "published": "2026-12-29T18:02:22Z",
+    "fetched_at": "2026-12-30T05:37:14.679236"
   },
   {
-    "title": "Unifying seismic measurements reveals computational plasticity in a large language model",
+    "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
     "authors": [
-      "Zicheng Gai",
-      "Jiahao Zhao",
-      "Jingyi Wang",
-      "Jiale Tang",
-      "Nan Xu",
-      "Daniel Dajun Zeng"
+      "Akilan Ramasamy",
+      "Leonardo Matone",
+      "Jorge Vega Bazantes",
+      "Huibo Cao",
+      "Daniel B. Straus",
+      "Aron Culotta",
+      "Jianwei Sun",
+      "Ruiqi Zhang"
     ],
-    "abstract": "A central goal of scientific machine learning is to translate complex observations into quantitative descriptions of the physical world. Here we pursue this goal in seismology with SeisAct, a single model that unifies diverse seismic measurements. SeisAct combines high-resolution waveform features with contextual representations learned by a pretrained large language model. Across seven core measurements on five datasets, SeisAct achieves state-of-the-art performance overall, ranking first or second on 14 of 17 metrics and on 15 with token-guided correction. Its frozen representations further enable generalization beyond the original supervision. Surprisingly, increasing backbone size from 0.6 to 4 billion parameters yields no consistent improvement in measurement accuracy. This finding motivates mechanistic experiments that reveal pronounced computational plasticity, whereby models sustain similar accuracy despite substantial changes in component importance with initialization, network topology and training history. SeisAct responds rapidly to natural-language requests, enabling the integration of learned scientific perception with general-purpose reasoning. Together, these findings suggest a division of labor in scientific machine learning between Science System 1 models that make verifiable measurements directly from observations and Science System 2 models that select and interpret them.",
-    "pdf_url": "https://arxiv.org/pdf/2612.44155v1",
-    "published": "2026-12-28T03:02:40Z",
-    "fetched_at": "2026-12-29T06:31:12.345429"
+    "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc",
+    "pdf_url": "https://arxiv.org/pdf/2612.47067v1",
+    "published": "2026-12-29T18:00:14Z",
+    "fetched_at": "2026-12-30T05:37:14.679253"
   }
 ]
